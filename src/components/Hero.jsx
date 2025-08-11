@@ -43,7 +43,7 @@ const Hero = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        <h1>Hi, I'm Jeffrin singh </h1>
+        <h1>Hi, I'm Jeffrin Singh </h1>
         <ReactTyped
           strings={[
             "Full Stack Developer",
