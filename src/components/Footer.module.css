@@ -1,0 +1,33 @@
+.footer {
+    background-color: #0a0a0a;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 -2px 8px rgba(0, 255, 200, 0.3);
+  }
+  
+  .copy {
+    color: #00ffc3;
+    font-size: 0.95rem;
+    text-shadow: 0 0 10px #00ffc3;
+  }
+  
+  .scrollTop {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(90deg, #00ffc3, #ff00c8);
+    color: #0a0a0a;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .scrollTop:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 200, 0.7);
+  }
+  
